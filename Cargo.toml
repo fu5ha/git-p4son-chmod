@@ -1,0 +1,10 @@
+[package]
+name = "git-p4son-chmod"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/fu5ha/git-p4son-chmod"
+
+[dependencies]
+clap = { version = "4.5", default-features = false, features = ["std", "help", "usage"] }
+git2 = { version = "0.19", default-features = false }
